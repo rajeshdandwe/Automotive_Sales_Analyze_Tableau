@@ -25,7 +25,7 @@ This project is saved as a **Tableau Packaged Workbook (`.twbx`)** created in **
 
 ### Option 1: Tableau Desktop
 1. Download or clone this repository.
-2. Double-click the `.twbx` file (`Tableau_Rajesh-Dandwe_CX-139-JUNE - Evening.twb` / packaged workbook) to open it directly in **Tableau Desktop** (v2020.1 or newer recommended).
+2. Double-click the `.twbx` file (`Automotive_Sales_Analytics_Dashboard.twb` / packaged workbook) to open it directly in **Tableau Desktop** (v2020.1 or newer recommended).
 3. Navigate across the dashboard tabs at the bottom and use the interactive filters to explore specific years, regions, or brands.
 
 ### Option 2: Tableau Public (Free)
